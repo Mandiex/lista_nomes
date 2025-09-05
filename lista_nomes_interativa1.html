@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Nomes - Clicar para Riscar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    li {
+      cursor: pointer;
+      margin: 5px 0;
+    }
+
+    .riscado {
+      text-decoration: line-through;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Lista de Nomes - Clique para Riscar</h2>
+  <ul id="listaNomes">
+    <li>01 Adélia Campos Soares</li>
+    <li>02 Alberto Luis de Siqueira</li>
+    <li>03 Alcides de oliveira pinto o</li>
+    <li>04 Amanda Minassian</li>
+    <li>05 Ana Paula Gouveia de Melo</li>
+    <li>06 Angelica de Oliveira</li>
+    <li>07 Betina Silva de Siqueira</li>
+    <li>08 Cleria Maria Palermo Guimarães</li>
+    <li>09 Cristiane Loize Pisano</li>
+    <li>10 Di Pisano</li>
+    <li>11 Eduardo Carneiro</li>
+    <li>12 Erick Lima Cardador</li>
+    <li>13 Gabriel Romeiko Rossi</li>
+    <li>14 Gael De Oliveira Santilli Palermo</li>
+    <li>15 Gisele torres cordeiro</li>
+    <li>16 Guillermo Hector Pisano</li>
+    <li>17 Irata Pinas Rossi</li>
+    <li>18 Isabella Matias Silva</li>
+    <li>19 Katia Cristina dos Santos Borges</li>
+    <li>20 Katia Cristiele Silva de Siqueira</li>
+    <li>21 Kevin Gomes Rodrigues</li>
+    <li>22 Klaus s h infante</li>
+    <li>23 Lavinya Gomes Rodrigues</li>
+    <li>24 Lilian Conceição Guimarães</li>
+    <li>25 Lilian Fernandes</li>
+    <li>26 Lorenzo Santilli</li>
+    <li>27 Luana Santilli</li>
+    <li>28 Luis Gustavo Santilli Palermo</li>
+    <li>29 Lupsy Torres cordeiro</li>
+    <li>30 Marcelo Eduardo Borges</li>
+    <li>31 Marcos Cesário</li>
+    <li>32 Marcos Gomes Rodrigues</li>
+    <li>33 Maria Auxiliadora A. Guimarães</li>
+    <li>34 Maria Genilda s h infante</li>
+    <li>35 Marilene Alves Ferreira</li>
+    <li>36 Marisa Souza</li>
+    <li>37 Meta h infante</li>
+    <li>38 Mitui Anzai Alves</li>
+    <li>39 Nayara Ramos Silva</li>
+    <li>40 Nelma Gomes Rodrigues</li>
+    <li>41 Patrícia Salem</li>
+    <li>42 Pedro Brandao</li>
+    <li>43 Rogerio Joaquim Moreira</li>
+    <li>44 Ronaldo Seiki Kagohara</li>
+    <li>45 Rosemeire Felix Tenorio</li>
+    <li>46 Ruth Coimbra Oliveira Pinto</li>
+    <li>47 Stephani Francine de Oliveira</li>
+    <li>48 Tiago Souza da Cruz</li>
+    <li>49 Valério Valdmir da Costa Francisco</li>
+    <li>50 Vanessa Romeiko</li>
+    <li>51 Vinicius Deus Deusdeth Guimarães</li>
+    <li>52 Wellington Wiliam Teixeira</li>
+  </ul>
+
+  <script>
+    const itens = document.querySelectorAll("#listaNomes li");
+
+    itens.forEach(item => {
+      item.addEventListener("click", () => {
+        // Só adiciona a classe riscado se ainda não tiver
+        if (!item.classList.contains("riscado")) {
+          item.classList.add("riscado");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
